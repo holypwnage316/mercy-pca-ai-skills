@@ -9,10 +9,10 @@ Reusable church website workflows for Friday. These skills document Mercy PCA's 
 | [Church website login](skills/church-website-login/SKILL.md) | Reuse or establish an authenticated session through Friday's existing Bitwarden access, including handling a restricted dashboard landing page and end-of-task logout and tab cleanup. |
 | [Add sermon](skills/add-sermon/SKILL.md) | Prepare sermon audio, enter metadata, upload the MP3, obtain publication approval, and verify the public sermon and audio. |
 | [Update announcements](skills/update-announcements/SKILL.md) | Duplicate an announcement, replace its content, set John Downs as author, publish and verify it, then send the user a Discord/Facebook summary in Telegram. |
-
 | [Upload bulletins](skills/upload-bulletins/SKILL.md) | Read an emailed bulletin PDF, copy page 2 into the website, upload the complete PDF, obtain preview approval, publish, and verify the bulletin. |
+| [Add sermon note](skills/add-sermon-note/SKILL.md) | Create or update Tithe.ly Apps sermon notes from a published bulletin, with the proposition, full outline, writable fields, public verification, and cleanup. |
 
-The sermon, announcement, and bulletin skills link to the shared login skill when authentication is needed. Keep all four skill folders together so those relative links remain available. Each workflow links to its screenshots at the step where they are useful.
+The sermon, sermon-note, announcement, and bulletin skills link to the shared login skill when authentication is needed. Keep all five skill folders together so those relative links remain available.
 
 ## Announcement inputs and output
 
@@ -42,7 +42,7 @@ Supply the source audio (typically an `.m4a` file or download link), exact sermo
 
 Email Friday the bulletin PDF and identify the service date and morning/evening service when these are not clear from the source. Friday uses **page 2** for the website's order of worship and sermon notes, and uploads the **complete PDF**. The skill covers duplication, service-date permalink and date fields, both content columns, draft saves, and a website preview sent to Bryan. Publication requires Bryan's explicit approval of that preview.
 
-After publishing, Friday locates the matching block on the public Bulletins page and verifies the full bulletin and PDF. The skill includes eleven walkthrough screenshots and uses the shared logout/tab-cleanup procedure. It has been checked structurally and against the walkthrough; a full live run in Friday's environment remains untested.
+After publishing, Friday locates the matching block on the public Bulletins page and verifies the full bulletin and PDF. She then creates or updates the matching Tithe.ly Apps sermon note from the printed outline, puts a writable note field beneath each outline point, and verifies the public ChurchLink page. The skill uses the shared logout/tab-cleanup procedure.
 
 ## End-of-task browser cleanup
 
