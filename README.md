@@ -11,8 +11,9 @@ Reusable church website workflows for Friday. These skills document Mercy PCA's 
 | [Update announcements](skills/update-announcements/SKILL.md) | Duplicate an announcement, replace its content, set John Downs as author, publish and verify it, then send the user a Discord/Facebook summary in Telegram. |
 | [Upload bulletins](skills/upload-bulletins/SKILL.md) | Read an emailed bulletin PDF, copy page 2 into the website, upload the complete PDF, obtain preview approval, publish, and verify the bulletin. |
 | [Add sermon note](skills/add-sermon-note/SKILL.md) | Create or update Tithe.ly Apps sermon notes from a published bulletin, with the proposition, full outline, writable fields, public verification, and cleanup. |
+| [Tithe.ly site migration](skills/tithely-site-migration/SKILL.md) | Build and verify Tithe.ly Sites pages, embedded forms, archives, navigation, and production-domain migrations with rollback and privacy safeguards. |
 
-The sermon, sermon-note, announcement, and bulletin skills link to the shared login skill when authentication is needed. Keep all five skill folders together so those relative links remain available.
+The sermon, sermon-note, announcement, and bulletin skills link to the shared login skill when authentication is needed. Keep all six skill folders together so those relative links remain available.
 
 ## Announcement inputs and output
 
