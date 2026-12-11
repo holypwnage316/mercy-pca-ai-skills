@@ -33,6 +33,8 @@ Forwarding headers, signatures, private correspondence, and incidental email add
 
 Before publishing, Friday compares the website and social drafts with the user's latest corrections and privacy choices. Event locations, site numbers, and private signup links are reviewed for public suitability. Obvious mechanical typos may be corrected without changing meaning; uncertain edits are flagged. Tracking links are replaced with verified public destinations when safely possible.
 
+On Tithe.ly Sites, announcements use the existing `announcements.jpg` media item for both the news-listing thumbnail and the individual post header; the similarly named `announcement-thumbnail.jpg` is not used.
+
 If the restricted Posts list hides published announcements, the skill provides a fallback through the public Articles page and a verified direct editor link to **Duplicate This**.
 
 ## Sermon inputs and output
