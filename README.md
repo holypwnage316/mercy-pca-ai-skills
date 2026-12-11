@@ -43,7 +43,7 @@ Supply the source audio (typically an `.m4a` file or download link), exact sermo
 
 Email Friday the bulletin PDF and identify the service date and morning/evening service when these are not clear from the source. Friday uses **page 2** for the website's order of worship and sermon notes, and uploads the **complete PDF**. The skill covers duplication, service-date permalink and date fields, both content columns, draft saves, and a website preview sent to Bryan. Publication requires Bryan's explicit approval of that preview.
 
-After publishing, Friday locates the matching block on the public Bulletins page and verifies the full bulletin and PDF. She then creates or updates the matching Tithe.ly Apps sermon note from the printed outline, puts a writable note field beneath each outline point, and verifies the public ChurchLink page. The skill uses the shared logout/tab-cleanup procedure.
+After publishing, Friday locates the matching block on the public Bulletins page and verifies the full bulletin and PDF. She then enters Church App administration through Mercy's normal Tithe.ly **Apps** product, creates or updates the matching sermon note from the printed outline, puts a writable note field beneath each outline point, and verifies the public ChurchLink page. The skill uses the shared logout/tab-cleanup procedure.
 
 ## End-of-task browser cleanup
 

@@ -13,7 +13,7 @@ Use this branch only when the request includes Tithe.ly Sites or a Church App se
 1. Reuse an authenticated Tithe.ly Sites session or enter through the organization dashboard's Sites product; verify the Sites administration surface before changing content, because the public site and the main Tithe.ly dashboard are distinct surfaces.
 2. Treat the manually maintained landing page at `https://mercypca.org/pages/bulletins` and the applicable `/bulletin-archive/<year>` page as two mandatory Tithe.ly destinations. Open both and check for the service date and source fingerprint before uploading, because updating only the year archive leaves the visitor-facing latest-links page stale.
 3. Upload the exact source PDF once and create or update the dated year-archive entry. Then edit the `Latest Bulletins` text block on `/pages/bulletins` so every bulletin in the current batch appears there with its morning/evening identity, full service date, and exact final PDF URL. Put the newest service first, keep all same-date services together, and keep the Browse the Archive links pointed at the current `/bulletin-archive/<year>` routes.
-4. Save or publish both destinations only within the authorization already granted. Reload each saved surface before retrying an uncertain action, because a slow response or closed modal is not evidence that the update failed.
+4. Treat changes to the year archive and `Latest Bulletins` block as immediate publication when Tithe.ly Sites offers no draft state: inspect and prepare the exact edits without saving, then apply them only after Bryan explicitly authorizes publication. Reload each saved surface before retrying an uncertain action, because a slow response or closed modal is not evidence that the update failed.
 5. Verify signed-out visitor access on `/pages/bulletins` and the applicable year archive independently. Require every current-batch service/date to appear exactly once on both surfaces and require each link to resolve to the same uploaded PDF bytes, because an uploaded media file or a year-archive entry alone does not complete the Tithe.ly bulletin publication.
 
 ### Replace a corrected published PDF
@@ -41,13 +41,14 @@ Use this branch only when the request includes Tithe.ly Sites or a Church App se
 
    Report exact-copy verification only when the hashes match, because matching titles and file sizes are insufficient.
 
-## 4. Create the Church App note only with App access
+## 4. Create the Church App note through Mercy's Tithe.ly Apps access
 
-1. Open `https://dash.churchlinkapp.com/Dash/login` in its own labeled task tab and inspect the empty form before entering credentials, because a Tithe.ly Sites or organization-dashboard session does not establish Church App access.
-2. Use a credential explicitly associated with the ChurchLink/Church App dashboard or request user-assisted sign-in. Do not test an ordinary Tithe.ly credential merely because the brands are related, because failed guesses expose secrets and do not establish the correct account.
-3. Follow the secure form sequence in `../church-website-login/SKILL.md`: fill and submit without an intermediate snapshot; if login fails with fields populated, clear them before capturing diagnostic state, because snapshots and DOM dumps can expose filled secrets.
-4. After access is verified, create the sermon note from the verified bulletin metadata and add the requested multiline writable text-area field. Reopen or preview the note and type a temporary harmless value into the field, then remove it if the interface persists test content, because seeing a field does not prove it accepts user input.
-5. If App access is blocked, leave the bulletin destinations completed, record the App row as blocked with the required access, and keep only the App login tab when the user will sign in manually, because unrelated completed work must not be repeated.
+1. Open Mercy's normal Tithe.ly organization dashboard at `https://app.tithely.com/12542499/dashboard` in a labeled task tab, sign in with the authorized `Tithely` Bitwarden item when needed, and follow the secure form sequence in `../church-website-login/SKILL.md`, because Mercy's Church App administration is reached through the ordinary Tithe.ly account.
+2. Select the **Apps** product or open `https://app.tithely.com/12542499/apps`, then require the redirected ChurchLink dashboard to show Mercy's App navigation and **Sermon Notes** before changing anything, because a successful Tithe.ly login alone does not prove the App surface loaded.
+3. Open **Sermon Notes**, check the complete list for the same title and service date, and update the exact match or create one note when none exists, because retries and interrupted runs must not create duplicates.
+4. Set the title, passage subtitle, speaker, service date and time, keywords, ESV Bible version, proposition, and every outline point from the verified bulletin. Insert one `{note}` field below each outline point, save once, reopen the list, and require the title and date to persist.
+5. Open the generated public ChurchLink page signed out and require HTTP 200, the exact title, passage, speaker, proposition, and outline, plus one writable `textarea` per `{note}` field, because the saved admin row alone does not prove that congregants received usable notes.
+6. If the normal Tithe.ly Apps route is unavailable, inspect that route's visible error before treating direct ChurchLink login as a fallback or requesting user help, because Mercy's established access does not require a separate ChurchLink credential.
 
 ## 5. Clean up each product
 
